@@ -9,9 +9,9 @@
   </PropertyGroup>
 
   <PropertyGroup>
-    <AbpVersion>10.4.0</AbpVersion>
-    <MicrotingMySqlVersion>10.0.7</MicrotingMySqlVersion>
-    <EfCoreVersion>10.0.7</EfCoreVersion>
+    <AbpVersion>10.5</AbpVersion>
+    <MicrotingMySqlVersion>10.0.10</MicrotingMySqlVersion>
+    <EfCoreVersion>10.0.10</EfCoreVersion>
   </PropertyGroup>
 
 </Project>

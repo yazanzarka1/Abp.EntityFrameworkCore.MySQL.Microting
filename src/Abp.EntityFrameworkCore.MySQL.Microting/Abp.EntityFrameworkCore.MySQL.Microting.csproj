@@ -12,9 +12,11 @@
     <RepositoryUrl>https://github.com/maliming/Abp.EntityFrameworkCore.MySQL.Microting</RepositoryUrl>
     <PackageProjectUrl>https://github.com/maliming/Abp.EntityFrameworkCore.MySQL.Microting</PackageProjectUrl>
     <PackageTags>abp;entity-framework-core;mysql;microting;pomelo</PackageTags>
+    <ManagePackageVersionsCentrally>false</ManagePackageVersionsCentrally>
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="$(EfCoreVersion)" />
     <PackageReference Include="Volo.Abp.EntityFrameworkCore" Version="$(AbpVersion)" />
     <PackageReference Include="Microting.EntityFrameworkCore.MySql" Version="$(MicrotingMySqlVersion)" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="$(EfCoreVersion)" />

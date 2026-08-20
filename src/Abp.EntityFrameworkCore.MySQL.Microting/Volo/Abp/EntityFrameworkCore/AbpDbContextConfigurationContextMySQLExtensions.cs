@@ -14,7 +14,7 @@ public static class AbpDbContextConfigurationContextMySQLExtensions
         if (context.ExistingConnection != null)
         {
             return context.DbContextOptions.UseMySql(context.ExistingConnection,
-                ServerVersion.AutoDetect(context.ConnectionString), optionsBuilder =>
+                MySqlServerVersion.LatestSupportedServerVersion, optionsBuilder =>
                 {
                     optionsBuilder.UseQuerySplittingBehavior(QuerySplittingBehavior.SplitQuery);
                     mySQLOptionsAction?.Invoke(optionsBuilder);
@@ -23,7 +23,7 @@ public static class AbpDbContextConfigurationContextMySQLExtensions
         else
         {
             return context.DbContextOptions.UseMySql(context.ConnectionString,
-                ServerVersion.AutoDetect(context.ConnectionString), optionsBuilder =>
+                MySqlServerVersion.LatestSupportedServerVersion, optionsBuilder =>
                 {
                     optionsBuilder.UseQuerySplittingBehavior(QuerySplittingBehavior.SplitQuery);
                     mySQLOptionsAction?.Invoke(optionsBuilder);
